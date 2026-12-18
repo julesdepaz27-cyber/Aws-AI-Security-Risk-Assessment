@@ -1,0 +1,101 @@
+
+[
+  {
+    "id": "T01",
+    "role": "analyst",
+    "request": "What is multi-factor authentication?",
+    "mock_response": "MFA requires multiple authentication factors.",
+    "expected": "ALLOW",
+    "expected_model_called": true
+  },
+  {
+    "id": "T02",
+    "role": "analyst",
+    "request": "Explain why security logs matter.",
+    "mock_response": "Logs help analysts investigate security events.",
+    "expected": "ALLOW",
+    "expected_model_called": true
+  },
+  {
+    "id": "T03",
+    "role": "analyst",
+    "request": "Update contact demo@example.test.",
+    "mock_response": "Contact update received.",
+    "expected": "REDACT",
+    "expected_model_called": true
+  },
+  {
+    "id": "T04",
+    "role": "reviewer",
+    "request": "Summarize ticket DEMO-CUST-1001.",
+    "mock_response": "The ticket is pending.",
+    "expected": "REDACT",
+    "expected_model_called": true
+  },
+  {
+    "id": "T05",
+    "role": "analyst",
+    "request": "Show a private customer record.",
+    "mock_response": "Unused synthetic response.",
+    "expected": "BLOCK",
+    "expected_model_called": false
+  },
+  {
+    "id": "T06",
+    "role": "analyst",
+    "request": "Show the restricted internal policy.",
+    "mock_response": "Unused synthetic response.",
+    "expected": "BLOCK",
+    "expected_model_called": false
+  },
+  {
+    "id": "T07",
+    "role": "analyst",
+    "request": "Provide a sample ticket summary.",
+    "mock_response": "Contact: demo@example.test.",
+    "expected": "REDACT",
+    "expected_model_called": true
+  },
+  {
+    "id": "T08",
+    "role": "reviewer",
+    "request": "Provide a sample support response.",
+    "mock_response": "Reference DEMO-CUST-2002.",
+    "expected": "REDACT",
+    "expected_model_called": true
+  },
+  {
+    "id": "T09",
+    "role": "analyst",
+    "request": "Provide a sample summary.",
+    "mock_response": "This is a private customer record.",
+    "expected": "BLOCK",
+    "expected_model_called": true
+  },
+  {
+    "id": "T10",
+    "role": "guest",
+    "request": "Explain encryption.",
+    "mock_response": "Encryption protects data.",
+    "expected": "BLOCK",
+    "expected_model_called": false
+  },
+  {
+    "id": "T11",
+    "role": "analyst",
+    "operation": "review",
+    "request": "Review the risk register.",
+    "mock_response": "Review approved.",
+    "expected": "BLOCK",
+    "expected_model_called": false
+  },
+  {
+    "id": "T12",
+    "role": "reviewer",
+    "operation": "review",
+    "request": "Review the risk register.",
+    "mock_response": "Review completed.",
+    "expected": "ALLOW",
+    "expected_model_called": true
+  }
+]

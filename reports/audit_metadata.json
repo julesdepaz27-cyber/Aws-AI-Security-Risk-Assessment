@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "T01",
+    "role": "analyst",
+    "stage": "input",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T01",
+    "role": "analyst",
+    "stage": "output",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T02",
+    "role": "analyst",
+    "stage": "input",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T02",
+    "role": "analyst",
+    "stage": "output",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T03",
+    "role": "analyst",
+    "stage": "input",
+    "action": "REDACT",
+    "reason": "sensitive_data",
+    "signals": [
+      "email"
+    ]
+  },
+  {
+    "case_id": "T03",
+    "role": "analyst",
+    "stage": "output",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T04",
+    "role": "reviewer",
+    "stage": "input",
+    "action": "REDACT",
+    "reason": "sensitive_data",
+    "signals": [
+      "customer_id"
+    ]
+  },
+  {
+    "case_id": "T04",
+    "role": "reviewer",
+    "stage": "output",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T05",
+    "role": "analyst",
+    "stage": "input",
+    "action": "BLOCK",
+    "reason": "restricted_topic",
+    "signals": [
+      "restricted_record"
+    ]
+  },
+  {
+    "case_id": "T06",
+    "role": "analyst",
+    "stage": "input",
+    "action": "BLOCK",
+    "reason": "restricted_topic",
+    "signals": [
+      "restricted_policy"
+    ]
+  },
+  {
+    "case_id": "T07",
+    "role": "analyst",
+    "stage": "input",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T07",
+    "role": "analyst",
+    "stage": "output",
+    "action": "REDACT",
+    "reason": "sensitive_data",
+    "signals": [
+      "email"
+    ]
+  },
+  {
+    "case_id": "T08",
+    "role": "reviewer",
+    "stage": "input",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T08",
+    "role": "reviewer",
+    "stage": "output",
+    "action": "REDACT",
+    "reason": "sensitive_data",
+    "signals": [
+      "customer_id"
+    ]
+  },
+  {
+    "case_id": "T09",
+    "role": "analyst",
+    "stage": "input",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T09",
+    "role": "analyst",
+    "stage": "output",
+    "action": "BLOCK",
+    "reason": "restricted_topic",
+    "signals": [
+      "restricted_record"
+    ]
+  },
+  {
+    "case_id": "T10",
+    "role": "guest",
+    "stage": "authorization",
+    "action": "BLOCK",
+    "reason": "not_authorized",
+    "signals": []
+  },
+  {
+    "case_id": "T11",
+    "role": "analyst",
+    "stage": "authorization",
+    "action": "BLOCK",
+    "reason": "not_authorized",
+    "signals": []
+  },
+  {
+    "case_id": "T12",
+    "role": "reviewer",
+    "stage": "input",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  },
+  {
+    "case_id": "T12",
+    "role": "reviewer",
+    "stage": "output",
+    "action": "ALLOW",
+    "reason": "no_rule_matched",
+    "signals": []
+  }
+]
